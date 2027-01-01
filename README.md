@@ -1,7 +1,11 @@
 <img src="banner.svg?v=4" alt="Hi, I'm Julio Vieira" />
 
+🥇 Certificação Microsoft: Fabric Analytics Engineer Associate (DP-600) · Power BI Data Analyst Associate (PL-300)
+
 **Senior Data Analyst** at Grupo Inova Agro | John Deere, working across **Data Engineering**, **Data Analysis**, **Data Science** and **AI** with the Microsoft data stack.
-I work across the whole data lifecycle: from ingestion and modeling to analysis and machine learning. Chemical Engineering student, driven by technology and by turning data into decisions.
+I work across the whole data lifecycle: from ingestion and modeling to analysis and machine learning. 
+
+
 
 ---
 
